@@ -1,0 +1,26 @@
+Version 4
+SymbolType CELL
+LINE Normal 16 88 16 96
+LINE Normal 16 0 16 8
+LINE Normal 32 16 0 16
+LINE Normal 32 80 32 16
+LINE Normal 0 80 32 80
+LINE Normal 0 16 0 80
+LINE Normal -16 40 0 48
+LINE Normal 0 48 -16 56
+LINE Normal -16 56 -16 40
+LINE Normal -16 48 -32 48
+LINE Normal 16 16 16 8
+LINE Normal 16 80 16 88
+WINDOW 0 48 16 Left 2
+SYMATTR Description A potentiometer
+SYMATTR SpiceLine R=10k Val=50
+PIN 16 0 NONE 0
+PINATTR PinName 1
+PINATTR SpiceOrder 1
+PIN 16 96 NONE 0
+PINATTR PinName 3
+PINATTR SpiceOrder 2
+PIN -32 48 NONE 8
+PINATTR PinName 2
+PINATTR SpiceOrder 3

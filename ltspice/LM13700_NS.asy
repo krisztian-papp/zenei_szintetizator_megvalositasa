@@ -1,0 +1,35 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -39 -94 176 85
+WINDOW 0 52 -88 Bottom 2
+WINDOW 3 69 90 Top 2
+SYMATTR Prefix X
+SYMATTR Value LM13700/NS
+SYMATTR ModelFile C:\Users\napla\Downloads\LM13700.MOD
+PIN -32 -64 LEFT 8
+PINATTR PinName Iabc
+PINATTR SpiceOrder 1
+PIN -32 -32 LEFT 8
+PINATTR PinName diode
+PINATTR SpiceOrder 2
+PIN -32 0 LEFT 8
+PINATTR PinName in+
+PINATTR SpiceOrder 3
+PIN -32 32 LEFT 8
+PINATTR PinName in-
+PINATTR SpiceOrder 4
+PIN 176 -64 RIGHT 8
+PINATTR PinName out
+PINATTR SpiceOrder 5
+PIN 176 -32 RIGHT 8
+PINATTR PinName V-
+PINATTR SpiceOrder 6
+PIN 176 0 RIGHT 8
+PINATTR PinName buffer in
+PINATTR SpiceOrder 7
+PIN 176 32 RIGHT 8
+PINATTR PinName buffer out
+PINATTR SpiceOrder 8
+PIN 176 64 RIGHT 8
+PINATTR PinName V+
+PINATTR SpiceOrder 9
